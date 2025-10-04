@@ -1,0 +1,124 @@
+body{
+    overflow: hidden;
+}
+.outerlayer{
+    display: flex;
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+}
+.imglayer{
+    position: relative;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    width: 700px;
+    background-color: #7EE7CC;
+    text-align: center;
+}
+.imglayer img{
+    height: 150px;
+    width: 150px;
+    margin-bottom: 100vh;
+    margin-top: 20vh;
+}
+.sublayer {
+    display: block;
+    position: relative;
+    width: 835px;
+    background-color:aliceblue;
+    
+}
+.sublayer h2{
+    position: relative;
+    top: 15vh;
+    text-align: center;
+    font-size: 30px;
+}
+.sublayer #service{
+    position: absolute;
+    right: 10px;
+    top: 10px;
+    font-size: 18px;
+}
+.sublayer .reg{
+    display: block;
+    width: 500px;
+    margin: 170px auto auto auto;
+    text-align: center;
+}
+.sublayer input{
+    height: 30px;
+    width: 280px;
+    margin-top: 5px;
+    border-radius: 5px;
+    padding-left: 10px;
+}
+.sublayer .email{
+    margin-left: auto;
+    margin-right: auto;
+    width: 280px;
+    text-align: left;
+    margin-top: 25px;
+}
+.sublayer .password{
+    
+    margin-left: auto;
+    margin-right: auto;
+    width: 280px;
+    text-align: left;
+    margin-top: 25px;
+}
+.sublayer a{
+    color: #289B98;
+}
+.sublayer #forgetpassword{
+    display: block;
+    margin-top: 5px;
+    margin-left: 170px;
+}
+.sublayer  button{
+    height: 30px;
+    width: 250px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 50px;
+    border-radius: 10px;
+    background-color: #7EE7CC;
+    border:1px #7EE7CC;
+
+}
+.sublayer a:focus{
+    color: #7EE7CC;
+}
+.sublayer .firstname{
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    width: 280px;
+    text-align: left;
+}
+.sublayer .common{
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    width: 280px;
+    text-align: left;
+    margin-top: 16px;
+}
+.sublayer .rememberme input{
+    height: 16px;
+    width: 16px;
+}
+.sublayer .rememberme{
+    margin-top: 5px;
+    margin-right: 160px;
+}
+.rememberme input{
+    accent-color: #289B98;
+}
+
+
